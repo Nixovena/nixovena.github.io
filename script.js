@@ -1,160 +1,176 @@
 document.addEventListener('DOMContentLoaded', () => {
-
-    // ===== NAVBAR SCROLL =====
+    // Sticky navbar subtle shadow
     const navbar = document.getElementById('navbar');
     if (navbar) {
-        const handleNavScroll = () => {
-            if (window.scrollY > 10) {
+        const updateScrollState = () => {
+            if (window.scrollY > 8) {
                 navbar.classList.add('scrolled');
             } else {
                 navbar.classList.remove('scrolled');
             }
         };
-        window.addEventListener('scroll', handleNavScroll, { passive: true });
-        handleNavScroll();
+        window.addEventListener('scroll', updateScrollState, { passive: true });
+        updateScrollState();
     }
 
-    // ===== MOBILE TOGGLE =====
+    // Mobile drawer menu
     const mobileToggle = document.getElementById('mobileToggle');
     const navLinks = document.getElementById('navLinks');
 
     if (mobileToggle && navLinks) {
+        const closeMenu = () => {
+            mobileToggle.classList.remove('active');
+            mobileToggle.setAttribute('aria-expanded', 'false');
+            navLinks.classList.remove('open');
+            document.body.style.overflow = '';
+        };
+
         mobileToggle.addEventListener('click', () => {
-            mobileToggle.classList.toggle('active');
-            navLinks.classList.toggle('open');
-            document.body.style.overflow = navLinks.classList.contains('open') ? 'hidden' : '';
+            const isOpen = navLinks.classList.toggle('open');
+            mobileToggle.classList.toggle('active', isOpen);
+            mobileToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+            document.body.style.overflow = isOpen ? 'hidden' : '';
         });
 
-        navLinks.querySelectorAll('a').forEach(link => {
-            link.addEventListener('click', () => {
-                mobileToggle.classList.remove('active');
-                navLinks.classList.remove('open');
-                document.body.style.overflow = '';
-            });
-        });
-    }
-
-    // ===== SCROLL REVEAL =====
-    const revealElements = document.querySelectorAll('.reveal');
-
-    if (revealElements.length > 0) {
-        const revealObserver = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
-                    revealObserver.unobserve(entry.target);
-                }
-            });
-        }, {
-            threshold: 0.08,
-            rootMargin: '0px 0px -40px 0px'
+        navLinks.querySelectorAll('a').forEach((link) => {
+            link.addEventListener('click', closeMenu);
         });
 
-        revealElements.forEach(el => revealObserver.observe(el));
-    }
-
-    // ===== SMOOTH SCROLL =====
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener('click', function (e) {
-            const href = this.getAttribute('href');
-            if (href === '#') return;
-
-            const target = document.querySelector(href);
-            if (target) {
-                e.preventDefault();
-                const navHeight = navbar ? navbar.offsetHeight : 0;
-                const targetPosition = target.getBoundingClientRect().top + window.scrollY - navHeight - 20;
-                window.scrollTo({
-                    top: targetPosition,
-                    behavior: 'smooth'
-                });
+        window.addEventListener('resize', () => {
+            if (window.innerWidth > 960 && navLinks.classList.contains('open')) {
+                closeMenu();
             }
         });
+    }
+
+    // Active navbar item highlight fallback
+    const currentFile = window.location.pathname.split('/').pop() || 'index.html';
+    document.querySelectorAll('.navbar-links a').forEach((link) => {
+        const href = link.getAttribute('href');
+        if (href === currentFile) {
+            link.classList.add('active');
+        }
     });
 
-    // ===== DOCS SIDEBAR ACTIVE STATE =====
-    const docsSidebarLinks = document.querySelectorAll('.docs-sidebar-nav a');
-
-    if (docsSidebarLinks.length > 0) {
-        const docsSections = [];
-
-        docsSidebarLinks.forEach(link => {
-            const href = link.getAttribute('href');
-            if (href && href.startsWith('#')) {
-                const section = document.querySelector(href);
-                if (section) {
-                    docsSections.push({ link, section });
-                }
+    // Sidebar scroll spy for About and Docs pages
+    const sideLinks = document.querySelectorAll('.side-nav-links a[href^="#"]');
+    if (sideLinks.length > 0) {
+        const mappedSections = [];
+        sideLinks.forEach((link) => {
+            const target = document.querySelector(link.getAttribute('href'));
+            if (target) {
+                mappedSections.push({ link, target });
             }
         });
 
-        if (docsSections.length > 0) {
-            const updateActiveSidebarLink = () => {
-                const scrollPos = window.scrollY + 100;
-                let activeIdx = 0;
+        if (mappedSections.length > 0) {
+            const updateActiveSideLink = () => {
+                const offset = window.scrollY + 120;
+                let activeIndex = 0;
 
-                docsSections.forEach((item, idx) => {
-                    if (scrollPos >= item.section.offsetTop) {
-                        activeIdx = idx;
+                mappedSections.forEach((item, index) => {
+                    if (offset >= item.target.offsetTop) {
+                        activeIndex = index;
                     }
                 });
 
-                docsSidebarLinks.forEach(l => l.classList.remove('active'));
-                docsSections[activeIdx].link.classList.add('active');
+                sideLinks.forEach((l) => l.classList.remove('active'));
+                mappedSections[activeIndex].link.classList.add('active');
             };
 
-            window.addEventListener('scroll', updateActiveSidebarLink, { passive: true });
-            updateActiveSidebarLink();
+            window.addEventListener('scroll', updateActiveSideLink, { passive: true });
+            updateActiveSideLink();
         }
     }
 
-    // ===== NAVBAR ACTIVE LINK HIGHLIGHT =====
-    const currentPage = window.location.pathname.split('/').pop() || 'index.html';
-    const navLinksAll = document.querySelectorAll('.navbar-links a');
+    // Category filter pills (Distros and Announcements pages)
+    const filterGroups = document.querySelectorAll('[data-filter-group]');
+    filterGroups.forEach((group) => {
+        const targetSelector = group.getAttribute('data-filter-group');
+        const buttons = group.querySelectorAll('.filter-pill');
+        const items = document.querySelectorAll(targetSelector);
 
-    navLinksAll.forEach(link => {
-        const href = link.getAttribute('href');
-        if (href === currentPage || (currentPage === '' && href === 'index.html')) {
-            link.classList.add('active');
-        } else if (!href.startsWith('#') && href !== currentPage) {
-            link.classList.remove('active');
-        }
-    });
+        buttons.forEach((button) => {
+            button.addEventListener('click', () => {
+                const filterValue = button.getAttribute('data-filter');
 
-    // ===== LIGHTBOX MODAL =====
-    const modal = document.getElementById("imageModal");
-    const modalImg = document.getElementById("img01");
-    const closeBtn = document.querySelector(".close");
-    const images = document.querySelectorAll('.distro-card-screenshot img, .about-image img');
+                buttons.forEach((b) => b.classList.remove('active'));
+                button.classList.add('active');
 
-    if (modal && modalImg && closeBtn) {
-        images.forEach(img => {
-            img.style.cursor = 'pointer';
-            img.addEventListener('click', function() {
-                modal.style.display = "flex";
-                modalImg.src = this.src;
-                document.body.style.overflow = "hidden";
+                items.forEach((item) => {
+                    const categories = (item.getAttribute('data-category') || '').split(' ');
+                    if (filterValue === 'all' || categories.includes(filterValue)) {
+                        item.classList.remove('hidden-by-filter');
+                    } else {
+                        item.classList.add('hidden-by-filter');
+                    }
+                });
             });
         });
+    });
 
-        const closeModal = () => {
-            modal.style.display = "none";
-            document.body.style.overflow = "";
+    // Copy to clipboard buttons (Contact page)
+    document.querySelectorAll('[data-copy]').forEach((btn) => {
+        btn.addEventListener('click', async () => {
+            const textToCopy = btn.getAttribute('data-copy');
+            if (!textToCopy) return;
+
+            const originalText = btn.textContent;
+            try {
+                await navigator.clipboard.writeText(textToCopy);
+                btn.textContent = 'Copied';
+                setTimeout(() => {
+                    btn.textContent = originalText;
+                }, 1800);
+            } catch {
+                btn.textContent = textToCopy;
+                setTimeout(() => {
+                    btn.textContent = originalText;
+                }, 2200);
+            }
+        });
+    });
+
+    // Screenshot Lightbox Modal
+    const modal = document.getElementById('imageModal');
+    const modalImg = document.getElementById('modalImage');
+    const modalCaption = document.getElementById('modalCaption');
+    const modalClose = document.getElementById('modalClose');
+
+    if (modal && modalImg) {
+        const openModal = (img) => {
+            modalImg.src = img.src;
+            modalImg.alt = img.alt || 'Desktop Screenshot';
+            if (modalCaption) {
+                modalCaption.textContent = img.alt || '';
+            }
+            modal.classList.add('open');
+            document.body.style.overflow = 'hidden';
         };
 
-        closeBtn.addEventListener('click', closeModal);
+        const closeModal = () => {
+            modal.classList.remove('open');
+            document.body.style.overflow = '';
+        };
 
-        window.addEventListener('click', (e) => {
-            if (e.target === modal) {
+        document.querySelectorAll('.distro-screenshot img').forEach((img) => {
+            img.addEventListener('click', () => openModal(img));
+        });
+
+        if (modalClose) {
+            modalClose.addEventListener('click', closeModal);
+        }
+
+        modal.addEventListener('click', (event) => {
+            if (event.target === modal) {
                 closeModal();
             }
         });
 
-        window.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape' && modal.style.display === 'flex') {
+        window.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape' && modal.classList.contains('open')) {
                 closeModal();
             }
         });
     }
-
 });

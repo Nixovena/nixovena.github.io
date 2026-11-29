@@ -5,365 +5,329 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-        content="Nixovena Linux & AI Labs develops free, open-source, specialised Linux distributions. Ten platforms covering desktop, security, rescue, OSINT, real-time and development workloads.">
+        content="Nixovena Linux & AI Labs is an independent, non-profit organization dedicated to developing practical, free, and open-source Linux distributions for every audience.">
     <meta name="keywords"
-        content="Linux, distributions, open source, free, Nixovena Linux & AI Labs, Zenclora, Fishy Linux, Hardenwing, Overkill Linux, Almighty Linux, Ultra Performance Tuning, Archanoxy, Releng Machine, Linoutrox">
-    <title>Nixovena Linux &amp; AI Labs | Specialised Linux Distributions</title>
+        content="Nixovena, Nixovena Labs, Linux distributions, open source, Debian, Zenclora, Hardenwing, Linoutrox, Fishy Linux, Logilocky, Overkill, Almighty, Archanoxy, Ultra Performance Tuning, Releng Machine">
+    <title>Nixovena Linux &amp; AI Labs | Free Open-Source Linux Distributions</title>
     <link rel="icon" type="image/png" href="Assets/nixovena.png">
-    <link rel="shortcut icon" href="Assets/nixovena.png" type="image/png">
+    <link rel="shortcut icon" type="image/png" href="Assets/nixovena.png">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Utility Bar -->
-    <div class="utility-bar">
-        <div class="utility-bar-inner">
-            <span class="utility-item"><span class="utility-dot"></span>Free &amp; Open Source</span>
-            <span class="utility-sep">|</span>
-            <span class="utility-item">Built on Debian</span>
-            <span class="utility-sep">|</span>
-            <span class="utility-item">Independent Linux Labs</span>
-            <div class="utility-spacer"></div>
-            <a href="contact.html" class="utility-link">Contact</a>
-            <a href="https://github.com/Nixovena" target="_blank" class="utility-link">GitHub</a>
-        </div>
-    </div>
-
     <!-- Navbar -->
-    <nav class="navbar" id="navbar">
+    <header class="navbar" id="navbar">
         <div class="navbar-inner">
             <a href="index.html" class="navbar-brand">
                 <img src="Assets/nixovena.png" alt="Nixovena Linux & AI Labs Logo">
-                <span>Nixovena Linux &amp; AI Labs</span>
+                <span class="brand-name">Nixovena Labs</span>
             </a>
-            <ul class="navbar-links" id="navLinks">
-                <li><a href="index.html" class="active">Home</a></li>
-                <li><a href="distros.html">Distributions</a></li>
-                <li><a href="#about-preview">About</a></li>
-                <li><a href="news.html">News</a></li>
-                <li><a href="docs.html">Docs</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">
+            <nav aria-label="Main navigation">
+                <ul class="navbar-links" id="navLinks">
+                    <li><a href="index.html" class="active">Homepage</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="distros.html">Distros</a></li>
+                    <li><a href="status.html">Status</a></li>
+                    <li><a href="announcements.html">Announcements</a></li>
+                    <li><a href="articles.html">Articles</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="docs.html">Docs</a></li>
+                </ul>
+            </nav>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation" aria-expanded="false">
                 <span></span>
                 <span></span>
                 <span></span>
             </button>
         </div>
-    </nav>
+    </header>
 
-    <!-- Hero -->
-    <section class="hero" id="hero">
-        <div class="hero-content">
-            <h1>Specialised Linux platforms<br>for every operational domain</h1>
-            <p class="hero-subtitle">
-                Nixovena Linux &amp; AI Labs designs free, open-source Linux distributions engineered for the desktop,
-                security operations, rescue, OSINT, real-time computing and distribution development.
-            </p>
-            <div class="hero-actions">
-                <a href="distros.html" class="btn btn-primary">View Distributions</a>
-                <a href="docs.html" class="btn btn-secondary">Read Documentation</a>
-            </div>
-            <div class="hero-stats">
-                <div class="hero-stat">
-                    <div class="hero-stat-value">11</div>
-                    <div class="hero-stat-label">Distributions</div>
-                </div>
-                <div class="hero-stat">
-                    <div class="hero-stat-value">100%</div>
-                    <div class="hero-stat-label">Open Source</div>
-                </div>
-                <div class="hero-stat">
-                    <div class="hero-stat-value">Debian</div>
-                    <div class="hero-stat-label">Upstream Base</div>
-                </div>
-                <div class="hero-stat">
-                    <div class="hero-stat-value">x86_64</div>
-                    <div class="hero-stat-label">Architecture</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Capabilities Strip -->
-    <section class="capabilities-strip">
-        <div class="container">
-            <div class="capabilities-grid">
-                <div class="capability">
-                    <div class="capability-icon">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2">
-                            <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
-                            <path d="M7 11V7a5 5 0 0 1 10 0v4" />
-                        </svg>
-                    </div>
-                    <h4>Security Hardening</h4>
-                    <p>Multi-layered defence, kernel hardening, strict firewall policies.</p>
-                </div>
-                <div class="capability">
-                    <div class="capability-icon">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2">
-                            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
-                        </svg>
-                    </div>
-                    <h4>Real-Time Performance</h4>
-                    <p>PREEMPT_RT kernels, scheduler tuning and IRQ steering for low-latency workloads.</p>
-                </div>
-                <div class="capability">
-                    <div class="capability-icon">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2">
-                            <circle cx="11" cy="11" r="8" />
-                            <line x1="21" y1="21" x2="16.65" y2="16.65" />
-                        </svg>
-                    </div>
-                    <h4>OSINT &amp; Forensics</h4>
-                    <p>Pre-integrated intelligence toolchains and operational security defaults.</p>
-                </div>
-                <div class="capability">
-                    <div class="capability-icon">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2">
-                            <path
-                                d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
-                        </svg>
-                    </div>
-                    <h4>Release Engineering</h4>
-                    <p>Automated multi-distro builds, ISO generation and package validation.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Portfolio (compact, links to distros.html) -->
-    <section class="section section-alt" id="portfolio">
-        <div class="container">
-            <div class="section-header reveal">
-                <span class="section-eyebrow">Product Portfolio</span>
-                <h2 class="section-title">Eleven platforms. One engineering discipline.</h2>
-                <p class="section-desc">Each distribution targets a distinct operational profile. Browse the catalog for
-                    technical specifications, screenshots and download channels.</p>
-            </div>
-
-            <div class="portfolio-grid">
-                <a href="distros.html#logilocky" class="portfolio-card reveal logilocky-special-card">
-                    <div class="special-banner">#GENERATIONEXT</div>
-                    <div class="portfolio-card-head">
-                        <img src="Assets/logilocky.png" alt="Logilocky AI Linux">
-                        <span class="portfolio-tag special-tag">AI / Desktop</span>
-                    </div>
-                    <h3>Logilocky AI Linux</h3>
-                    <p>Next-generation Linux distribution optimized for AI workloads and daily use.</p>
-                    <span class="portfolio-link">Specifications <span>&rarr;</span></span>
-                </a>
-                <a href="distros.html#zenclora" class="portfolio-card reveal">
-                    <div class="portfolio-card-head">
-                        <img src="Assets/zenclora.png" alt="Zenclora OS">
-                        <span class="portfolio-tag">Desktop</span>
-                    </div>
-                    <h3>Zenclora OS</h3>
-                    <p>Stable Debian-based desktop platform for daily use.</p>
-                    <span class="portfolio-link">Specifications <span>&rarr;</span></span>
-                </a>
-                <a href="distros.html#fishy" class="portfolio-card reveal">
-                    <div class="portfolio-card-head">
-                        <img src="Assets/fishy.png" alt="Fishy Linux">
-                        <span class="portfolio-tag">Lightweight</span>
-                    </div>
-                    <h3>Fishy Linux</h3>
-                    <p>Minimal LXQt platform for legacy and low-resource hardware.</p>
-                    <span class="portfolio-link">Specifications <span>&rarr;</span></span>
-                </a>
-                <a href="distros.html#leng" class="portfolio-card reveal">
-                    <div class="portfolio-card-head">
-                        <img src="Assets/leng.png" alt="LENG Toolkit">
-                        <span class="portfolio-tag">Rescue</span>
-                    </div>
-                    <h3>LENG Toolkit Live</h3>
-                    <p>Live recovery environment for system engineers and IT operations.</p>
-                    <span class="portfolio-link">Specifications <span>&rarr;</span></span>
-                </a>
-                <a href="distros.html#hardenwing" class="portfolio-card reveal">
-                    <div class="portfolio-card-head">
-                        <img src="Assets/hardenwing.png" alt="Hardenwing OS">
-                        <span class="portfolio-tag">Security</span>
-                    </div>
-                    <h3>Hardenwing OS</h3>
-                    <p>Multi-layered hardened desktop with strict firewall policy.</p>
-                    <span class="portfolio-link">Specifications <span>&rarr;</span></span>
-                </a>
-                <a href="distros.html#overkill" class="portfolio-card reveal">
-                    <div class="portfolio-card-head">
-                        <img src="Assets/overkill.png" alt="Overkill Linux">
-                        <span class="portfolio-tag">All-In-One</span>
-                    </div>
-                    <h3>Overkill Linux</h3>
-                    <p>KDE Plasma multi-edition platform with one-click deployment.</p>
-                    <span class="portfolio-link">Specifications <span>&rarr;</span></span>
-                </a>
-                <a href="distros.html#almighty" class="portfolio-card reveal">
-                    <div class="portfolio-card-head">
-                        <img src="Assets/almighty.png" alt="Almighty Linux">
-                        <span class="portfolio-tag">OSINT</span>
-                    </div>
-                    <h3>Almighty Linux</h3>
-                    <p>Kali-based OSINT platform with curated intelligence tooling.</p>
-                    <span class="portfolio-link">Specifications <span>&rarr;</span></span>
-                </a>
-                <a href="distros.html#upt" class="portfolio-card reveal">
-                    <div class="portfolio-card-head">
-                        <img src="Assets/upt.png" alt="Ultra Performance Tuning">
-                        <span class="portfolio-tag">Real-Time</span>
-                    </div>
-                    <h3>Ultra Performance Tuning</h3>
-                    <p>PREEMPT_RT real-time platform for DAW, robotics and automation.</p>
-                    <span class="portfolio-link">Specifications <span>&rarr;</span></span>
-                </a>
-                <a href="distros.html#archanoxy" class="portfolio-card reveal">
-                    <div class="portfolio-card-head">
-                        <img src="Assets/archanoxy.png" alt="Archanoxy">
-                        <span class="portfolio-tag">Pentesting</span>
-                    </div>
-                    <h3>Archanoxy</h3>
-                    <p>Arch-based minimal pen-testing platform with Openbox WM.</p>
-                    <span class="portfolio-link">Specifications <span>&rarr;</span></span>
-                </a>
-                <a href="distros.html#releng" class="portfolio-card reveal">
-                    <div class="portfolio-card-head">
-                        <img src="Assets/rm.png" alt="Releng Machine">
-                        <span class="portfolio-tag">DevOps</span>
-                    </div>
-                    <h3>Releng Machine</h3>
-                    <p>Build kitchen for multi-distro release engineering pipelines.</p>
-                    <span class="portfolio-link">Specifications <span>&rarr;</span></span>
-                </a>
-                <a href="distros.html#linoutrox" class="portfolio-card reveal">
-                    <div class="portfolio-card-head">
-                        <img src="Assets/linoutrox.png" alt="Linoutrox">
-                        <span class="portfolio-tag">Minimalist</span>
-                    </div>
-                    <h3>Linoutrox</h3>
-                    <p>Minimalist Openbox platform completely stripped of distractions.</p>
-                    <span class="portfolio-link">Specifications <span>&rarr;</span></span>
-                </a>
-            </div>
-
-            <div class="portfolio-cta reveal">
-                <a href="distros.html" class="btn btn-outline">Browse Full Catalog &rarr;</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- About -->
-    <section class="section" id="about-preview">
-        <div class="container">
-            <div class="about-grid">
-                <div class="about-image reveal">
-                    <video src="Assets/teaser.mp4" autoplay loop muted playsinline
-                        style="width: 100%; max-width: 650px; border-radius: 10px; box-shadow: 0 24px 48px rgba(0,0,0,0.7), 0 0 0 1px rgba(255,255,255,0.05); object-fit: cover;"></video>
-                </div>
-                <div class="about-content reveal reveal-delay-2">
-                    <span class="section-eyebrow">About the Organisation</span>
-                    <h2>An independent Linux engineering laboratory.</h2>
-                    <p>Nixovena Linux &amp; AI Labs is an independent organisation focused on engineering free,
-                        open-source Linux distributions for distinct operational domains. The institutional mission is
-                        to make Linux accessible, secure, and powerful across a broad spectrum of use cases &mdash; from
-                        general computing to security research.</p>
-                    <p>Every distribution addresses a concrete, real-world requirement: a clean desktop experience, an
-                        engineer rescue toolkit, a hardened security platform, or a deterministic real-time runtime.</p>
-                    <div class="about-values">
-                        <div class="about-value">
-                            <div class="about-value-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
-                                    stroke="currentColor" stroke-width="2">
-                                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
-                                    <path d="M7 11V7a5 5 0 0 1 10 0v4" />
-                                </svg></div>
-                            <h4>Open Source</h4>
-                            <p>100% free and open source, in perpetuity.</p>
-                        </div>
-                        <div class="about-value">
-                            <div class="about-value-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
-                                    stroke="currentColor" stroke-width="2">
-                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-                                </svg></div>
-                            <h4>Security First</h4>
-                            <p>Built with security as a core engineering principle.</p>
-                        </div>
-                        <div class="about-value">
-                            <div class="about-value-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
-                                    stroke="currentColor" stroke-width="2">
-                                    <circle cx="12" cy="12" r="10" />
-                                    <line x1="2" y1="12" x2="22" y2="12" />
-                                    <path
-                                        d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
-                                </svg></div>
-                            <h4>Community</h4>
-                            <p>Maintained transparently for the open-source ecosystem.</p>
-                        </div>
-                        <div class="about-value">
-                            <div class="about-value-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
-                                    stroke="currentColor" stroke-width="2">
-                                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
-                                </svg></div>
-                            <h4>Performance</h4>
-                            <p>Engineered for speed, efficiency and predictability.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Docs Preview -->
-    <section class="section section-alt" id="docs-preview">
-        <div class="container">
-            <div class="section-header center reveal">
-                <span class="section-eyebrow">Documentation</span>
-                <h2 class="section-title">Get Started</h2>
-                <p class="section-desc">Comprehensive guides, installation instructions and reference materials for all
-                    distributions in the catalog.</p>
-            </div>
-            <div class="docs-grid">
-                <a href="docs.html#getting-started" class="docs-card reveal reveal-delay-1">
-                    <div class="docs-card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2">
-                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
-                            <polyline points="22 4 12 14.01 9 11.01" />
-                        </svg></div>
-                    <h3>Getting Started</h3>
-                    <p>An overview of the Nixovena distributions, their design philosophies and recommended use cases.
+    <main>
+        <!-- Hero -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Free, open-source Linux distributions built for every audience.</h1>
+                    <p class="hero-subtitle">
+                        Nixovena Linux &amp; AI Labs is an independent, non-profit organization dedicated to creating
+                        useful, reliable, and free Linux operating systems for users of all backgrounds.
                     </p>
-                    <span class="docs-card-link">Read Guide <span>&rarr;</span></span>
-                </a>
-                <a href="docs.html#faq" class="docs-card reveal reveal-delay-2">
-                    <div class="docs-card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2">
-                            <circle cx="12" cy="12" r="10" />
-                            <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" />
-                            <line x1="12" y1="17" x2="12.01" y2="17" />
-                        </svg></div>
-                    <h3>FAQ</h3>
-                    <p>Common questions and authoritative answers covering installation, support and base technology.
-                    </p>
-                    <span class="docs-card-link">Read FAQ <span>&rarr;</span></span>
-                </a>
-                <a href="docs.html#contributing" class="docs-card reveal reveal-delay-3">
-                    <div class="docs-card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2">
-                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
-                            <circle cx="9" cy="7" r="4" />
-                            <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
-                            <path d="M16 3.13a4 4 0 0 1 0 7.75" />
-                        </svg></div>
-                    <h3>Contributing</h3>
-                    <p>Guidelines for contributing code, documentation, testing or design to any Nixovena project.</p>
-                    <span class="docs-card-link">Learn More <span>&rarr;</span></span>
-                </a>
+                    <div class="hero-actions">
+                        <a href="distros.html" class="btn btn-primary">Explore Distros</a>
+                        <a href="about.html" class="btn btn-secondary">About Nixovena Labs</a>
+                        <a href="docs.html" class="btn btn-ghost">Documentation</a>
+                    </div>
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
+
+        <!-- Distributions Directory -->
+        <section class="section section-subtle">
+            <div class="container">
+                <div class="section-header-row">
+                    <div class="section-header">
+                        <span class="section-eyebrow">Distribution Catalog</span>
+                        <h2 class="section-title">Eleven platforms in the Nixovena lineup</h2>
+                        <p class="section-desc">Browse specifications, screenshots, and selection guidance on the
+                            Distros page.</p>
+                    </div>
+                    <a href="distros.html" class="btn btn-secondary">Open Full Catalog &rarr;</a>
+                </div>
+
+                <div class="directory-grid">
+                    <a href="distros.html#zenclora" class="directory-item">
+                        <div>
+                            <div class="directory-head">
+                                <img src="Assets/zenclora.png" alt="Zenclora OS Logo">
+                                <div>
+                                    <div class="directory-title">Zenclora OS</div>
+                                    <span class="directory-tag">Desktop / Debian Stable</span>
+                                </div>
+                            </div>
+                            <p class="directory-desc" style="margin-top: 10px;">Balanced daily desktop distribution
+                                with simplified system management commands.</p>
+                        </div>
+                        <div class="directory-foot">
+                            <span>GNOME, MATE</span>
+                            <span>Details &rarr;</span>
+                        </div>
+                    </a>
+
+                    <a href="distros.html#hardenwing" class="directory-item">
+                        <div>
+                            <div class="directory-head">
+                                <img src="Assets/hardenwing.png" alt="Hardenwing OS Logo">
+                                <div>
+                                    <div class="directory-title">Hardenwing OS</div>
+                                    <span class="directory-tag">Security / Debian Stable</span>
+                                </div>
+                            </div>
+                            <p class="directory-desc" style="margin-top: 10px;">Multi-layered hardened workstation with
+                                Jails isolation, BadUSB protection, and strict firewall defaults.</p>
+                        </div>
+                        <div class="directory-foot">
+                            <span>GNOME (Wayland)</span>
+                            <span>Details &rarr;</span>
+                        </div>
+                    </a>
+
+                    <a href="distros.html#linoutrox" class="directory-item">
+                        <div>
+                            <div class="directory-head">
+                                <img src="Assets/linoutrox.png" alt="Linoutrox Logo">
+                                <div>
+                                    <div class="directory-title">Linoutrox</div>
+                                    <span class="directory-tag">Minimalist / Debian</span>
+                                </div>
+                            </div>
+                            <p class="directory-desc" style="margin-top: 10px;">Distraction-free minimalist system
+                                built around Openbox and essential daily tools.</p>
+                        </div>
+                        <div class="directory-foot">
+                            <span>Openbox WM</span>
+                            <span>Details &rarr;</span>
+                        </div>
+                    </a>
+
+                    <a href="distros.html#fishy" class="directory-item">
+                        <div>
+                            <div class="directory-head">
+                                <img src="Assets/fishy.png" alt="Fishy Linux Logo">
+                                <div>
+                                    <div class="directory-title">Fishy Linux</div>
+                                    <span class="directory-tag">Lightweight / Debian Stable</span>
+                                </div>
+                            </div>
+                            <p class="directory-desc" style="margin-top: 10px;">Fast LXQt environment engineered for
+                                older computers and low-memory hardware.</p>
+                        </div>
+                        <div class="directory-foot">
+                            <span>LXQt</span>
+                            <span>Details &rarr;</span>
+                        </div>
+                    </a>
+
+                    <a href="distros.html#logilocky" class="directory-item">
+                        <div>
+                            <div class="directory-head">
+                                <img src="Assets/logilocky.png" alt="Logilocky AI Linux Logo">
+                                <div>
+                                    <div class="directory-title">Logilocky AI Linux</div>
+                                    <span class="directory-tag">AI Workstation / Debian</span>
+                                </div>
+                            </div>
+                            <p class="directory-desc" style="margin-top: 10px;">Workstation configured for running
+                                offline AI models with custom desktop utilities.</p>
+                        </div>
+                        <div class="directory-foot">
+                            <span>MATE</span>
+                            <span>Details &rarr;</span>
+                        </div>
+                    </a>
+
+                    <a href="distros.html#overkill" class="directory-item">
+                        <div>
+                            <div class="directory-head">
+                                <img src="Assets/overkill.png" alt="Overkill Linux Logo">
+                                <div>
+                                    <div class="directory-title">Overkill Linux</div>
+                                    <span class="directory-tag">Multi-Edition / Debian</span>
+                                </div>
+                            </div>
+                            <p class="directory-desc" style="margin-top: 10px;">KDE Plasma platform featuring
+                                single-click edition deployment via Overkill System Manager.</p>
+                        </div>
+                        <div class="directory-foot">
+                            <span>KDE Plasma</span>
+                            <span>Details &rarr;</span>
+                        </div>
+                    </a>
+
+                    <a href="distros.html#leng" class="directory-item">
+                        <div>
+                            <div class="directory-head">
+                                <img src="Assets/leng.png" alt="Linux Engineer Toolkit Live Logo">
+                                <div>
+                                    <div class="directory-title">Linux Engineer Toolkit Live</div>
+                                    <span class="directory-tag">Rescue / Debian Stable</span>
+                                </div>
+                            </div>
+                            <p class="directory-desc" style="margin-top: 10px;">Live-only recovery and disk
+                                maintenance environment for system engineers.</p>
+                        </div>
+                        <div class="directory-foot">
+                            <span>MATE (Live)</span>
+                            <span>Details &rarr;</span>
+                        </div>
+                    </a>
+
+                    <a href="distros.html#almighty" class="directory-item">
+                        <div>
+                            <div class="directory-head">
+                                <img src="Assets/almighty.png" alt="Almighty Linux Logo">
+                                <div>
+                                    <div class="directory-title">Almighty Linux</div>
+                                    <span class="directory-tag">OSINT / Kali Linux</span>
+                                </div>
+                            </div>
+                            <p class="directory-desc" style="margin-top: 10px;">Kali-based OSINT distribution combining
+                                intelligence tools and privacy defaults.</p>
+                        </div>
+                        <div class="directory-foot">
+                            <span>MATE</span>
+                            <span>Details &rarr;</span>
+                        </div>
+                    </a>
+
+                    <a href="distros.html#upt" class="directory-item">
+                        <div>
+                            <div class="directory-head">
+                                <img src="Assets/upt.png" alt="Ultra Performance Tuning Logo">
+                                <div>
+                                    <div class="directory-title">Ultra Performance Tuning</div>
+                                    <span class="directory-tag">Real-Time / Debian Stable</span>
+                                </div>
+                            </div>
+                            <p class="directory-desc" style="margin-top: 10px;">PREEMPT_RT patched kernel tuned for
+                                DAW audio, robotics, and automation.</p>
+                        </div>
+                        <div class="directory-foot">
+                            <span>XFCE4</span>
+                            <span>Details &rarr;</span>
+                        </div>
+                    </a>
+
+                    <a href="distros.html#archanoxy" class="directory-item">
+                        <div>
+                            <div class="directory-head">
+                                <img src="Assets/archanoxy.png" alt="Archanoxy Logo">
+                                <div>
+                                    <div class="directory-title">Archanoxy</div>
+                                    <span class="directory-tag">Pentesting / Arch &amp; BlackArch</span>
+                                </div>
+                            </div>
+                            <p class="directory-desc" style="margin-top: 10px;">Minimal terminal-centric penetration
+                                testing system built on Arch and BlackArch.</p>
+                        </div>
+                        <div class="directory-foot">
+                            <span>Openbox WM</span>
+                            <span>Details &rarr;</span>
+                        </div>
+                    </a>
+
+                    <a href="distros.html#releng" class="directory-item">
+                        <div>
+                            <div class="directory-head">
+                                <img src="Assets/rm.png" alt="Releng Machine Logo">
+                                <div>
+                                    <div class="directory-title">Releng Machine</div>
+                                    <span class="directory-tag">Release Engineering / Internal</span>
+                                </div>
+                            </div>
+                            <p class="directory-desc" style="margin-top: 10px;">Internal multi-distro build and ISO
+                                automation platform (not publicly released).</p>
+                        </div>
+                        <div class="directory-foot">
+                            <span>MATE</span>
+                            <span>Details &rarr;</span>
+                        </div>
+                    </a>
+
+                    <a href="distros.html#which-distro" class="directory-item card-subtle">
+                        <div>
+                            <div class="directory-head">
+                                <div class="card-icon" style="margin-bottom: 0; width: 38px; height: 38px;">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <circle cx="11" cy="11" r="8" />
+                                        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <div class="directory-title">Not sure which to pick?</div>
+                                    <span class="directory-tag">Selection Guide</span>
+                                </div>
+                            </div>
+                            <p class="directory-desc" style="margin-top: 10px;">Match your daily, security, minimalist,
+                                or legacy hardware requirements in seconds.</p>
+                        </div>
+                        <div class="directory-foot">
+                            <span>Which One Is For Me?</span>
+                            <span>Open Guide &rarr;</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Links Band -->
+        <section class="section">
+            <div class="container">
+                <div class="grid-3">
+                    <a href="about.html" class="card" style="display: block;">
+                        <span class="section-eyebrow">Organization</span>
+                        <h3>About &amp; FAQ</h3>
+                        <p>Learn what Nixovena Linux &amp; AI Labs is and read answers to frequently asked questions.</p>
+                    </a>
+
+                    <a href="announcements.html" class="card" style="display: block;">
+                        <span class="section-eyebrow">Updates</span>
+                        <h3>Announcements</h3>
+                        <p>Follow release milestones, project rebrandings, and DistroWatch listing updates across the
+                            organization.</p>
+                    </a>
+
+                    <a href="docs.html" class="card" style="display: block;">
+                        <span class="section-eyebrow">Reference</span>
+                        <h3>Documentation</h3>
+                        <p>Review getting started guides, BIOS/UEFI boot notes, installation workarounds, and
+                            contribution instructions.</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
 
     <!-- Footer -->
     <footer class="footer">
@@ -371,78 +335,85 @@
             <div class="footer-grid">
                 <div class="footer-about">
                     <div class="footer-brand">
-                        <img src="Assets/nixovena.png" alt="Nixovena Labs">
+                        <img src="Assets/nixovena.png" alt="Nixovena Labs Logo">
                         <span>Nixovena Linux &amp; AI Labs</span>
                     </div>
-                    <p>Engineering free, open-source Linux distributions for specialised operational domains.</p>
+                    <p>Independent non-profit organization developing free, open-source Linux distributions for every
+                        audience.</p>
                     <div class="footer-social">
-                        <a href="https://github.com/Nixovena" target="_blank" aria-label="GitHub">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                        <a href="https://github.com/Nixovena" target="_blank" rel="noopener noreferrer"
+                            aria-label="GitHub">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
                                 <path
                                     d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
                             </svg>
                         </a>
-                        <a href="https://x.com/Nixovena" target="_blank" aria-label="X">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                        <a href="https://x.com/Nixovena" target="_blank" rel="noopener noreferrer" aria-label="X">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
                                 <path
                                     d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
                             </svg>
                         </a>
-                        <a href="https://youtube.com/@Nixovena" target="_blank" aria-label="YouTube">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                        <a href="https://youtube.com/@Nixovena" target="_blank" rel="noopener noreferrer"
+                            aria-label="YouTube">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
                                 <path
                                     d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
                             </svg>
                         </a>
                     </div>
                 </div>
+
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Homepage</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="distros.html">Distros</a></li>
+                        <li><a href="status.html">Status</a></li>
+                        <li><a href="announcements.html">Announcements</a></li>
+                        <li><a href="articles.html">Articles</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="docs.html">Docs</a></li>
+                    </ul>
+                </div>
+
                 <div class="footer-col">
                     <h4>Distributions</h4>
                     <ul>
                         <li><a href="distros.html#logilocky">Logilocky AI Linux</a></li>
                         <li><a href="distros.html#zenclora">Zenclora OS</a></li>
                         <li><a href="distros.html#fishy">Fishy Linux</a></li>
-                        <li><a href="distros.html#leng">LENG Toolkit</a></li>
+                        <li><a href="distros.html#leng">LENG Toolkit Live</a></li>
                         <li><a href="distros.html#hardenwing">Hardenwing OS</a></li>
                         <li><a href="distros.html#overkill">Overkill Linux</a></li>
                         <li><a href="distros.html#almighty">Almighty Linux</a></li>
                         <li><a href="distros.html#upt">Ultra Performance Tuning</a></li>
                         <li><a href="distros.html#archanoxy">Archanoxy</a></li>
-                        <li><a href="distros.html#releng">Releng Machine</a></li>
                         <li><a href="distros.html#linoutrox">Linoutrox</a></li>
+                        <li><a href="distros.html#releng">Releng Machine</a></li>
                     </ul>
                 </div>
+
                 <div class="footer-col">
                     <h4>Resources</h4>
                     <ul>
-                        <li><a href="news.html">News</a></li>
-                        <li><a href="docs.html">Documentation</a></li>
                         <li><a href="docs.html#getting-started">Getting Started</a></li>
-                        <li><a href="docs.html#faq">FAQ</a></li>
+                        <li><a href="about.html#faq">FAQ</a></li>
+                        <li><a href="docs.html#known-issues">Install Troubleshooting</a></li>
                         <li><a href="docs.html#contributing">Contributing</a></li>
-                    </ul>
-                </div>
-                <div class="footer-col">
-                    <h4>Organization</h4>
-                    <ul>
-                        <li><a href="#about-preview">About</a></li>
-                        <li><a href="contact.html">Contact</a></li>
-                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="docs.html#legal">Legal &amp; Copyright</a></li>
                     </ul>
                 </div>
             </div>
+
             <div class="footer-bottom">
-                <span>&copy; 2026 <a href="https://nixovena.org" style="color: inherit; text-decoration: none;">Nixovena
-                        Linux &amp; AI Labs</a>. All rights reserved.</span>
+                <span>&copy; 2026 <a href="https://nixovena.org" style="color: inherit;">Nixovena Linux &amp; AI
+                        Labs</a>. All rights reserved.</span>
+                <span>Independent Open Source Organization</span>
             </div>
         </div>
     </footer>
-
-    <!-- Lightbox Modal -->
-    <div id="imageModal" class="modal">
-        <span class="close">&times;</span>
-        <img class="modal-content" id="img01">
-    </div>
 
     <script src="script.js"></script>
 </body>

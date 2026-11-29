@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="About Nixovena Linux & AI Labs: organization overview, frequently asked questions, ethics, and design aesthetics.">
+    <title>About | Nixovena Linux &amp; AI Labs</title>
+    <link rel="icon" type="image/png" href="Assets/nixovena.png">
+    <link rel="shortcut icon" type="image/png" href="Assets/nixovena.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="navbar-inner">
+            <a href="index.html" class="navbar-brand">
+                <img src="Assets/nixovena.png" alt="Nixovena Linux & AI Labs Logo">
+                <span class="brand-name">Nixovena Labs</span>
+            </a>
+            <nav aria-label="Main navigation">
+                <ul class="navbar-links" id="navLinks">
+                    <li><a href="index.html">Homepage</a></li>
+                    <li><a href="about.html" class="active">About</a></li>
+                    <li><a href="distros.html">Distros</a></li>
+                    <li><a href="status.html">Status</a></li>
+                    <li><a href="announcements.html">Announcements</a></li>
+                    <li><a href="articles.html">Articles</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="docs.html">Docs</a></li>
+                </ul>
+            </nav>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <div class="page-header">
+            <div class="container">
+                <span class="page-eyebrow">Organization</span>
+                <h1>About Nixovena Labs</h1>
+                <p>Who we are, how we build, our ethical commitments, and our design philosophy.</p>
+            </div>
+        </div>
+
+        <!-- Plain Prose Content -->
+        <section class="section">
+            <div class="container">
+                <div class="prose-narrow">
+
+                    <!-- About -->
+                    <section class="prose-section" id="what-is-nixovena">
+                        <h2>About Nixovena Labs</h2>
+                        <p>
+                            Nixovena Labs is an independent, non-profit, boutique Linux distribution development
+                            laboratory that provides free, open-source, stable, and secure operating systems tailored
+                            to both everyday and niche purposes.
+                        </p>
+                        <p>
+                            Our goal is simple: to help every user find a clean, reliable, and well-crafted Linux
+                            distribution that fits their exact needs. Rather than forcing every workflow into a single
+                            generic system, Nixovena Labs maintains a focused lineup of distributions spanning daily
+                            desktop computing, minimalism, legacy hardware, security hardening, system recovery, OSINT,
+                            penetration testing, real-time performance, and offline AI.
+                        </p>
+                        <p>
+                            Every distribution is built on proven upstream foundations, primarily Debian alongside
+                            Arch Linux and Kali Linux, and is released free in perpetuity with no paid tiers, no
+                            advertising, and no telemetry.
+                        </p>
+                    </section>
+
+                    <!-- FAQ -->
+                    <section class="prose-section" id="faq">
+                        <h2>Frequently Asked Questions</h2>
+
+                        <h3>I use NVIDIA hardware. Can I use the distributions?</h3>
+                        <p>
+                            Yes. The distributions support NVIDIA drivers, and some simplify installation with
+                            dedicated helper tooling. If you see a black screen on boot, use the
+                            <code>nomodeset</code> kernel parameter and install the recommended NVIDIA driver
+                            afterward.
+                        </p>
+
+                        <h3>How can I contact Nixovena Labs?</h3>
+                        <p>
+                            Official channels are listed on the <a href="contact.html">Contact page</a>.
+                        </p>
+
+                        <h3>Are the distributions free?</h3>
+                        <p>
+                            Yes. All distributions are 100% free and open source. There are no hidden fees, no premium
+                            tiers, and no telemetry.
+                        </p>
+
+                        <h3>Does it work on UEFI?</h3>
+                        <p>
+                            Yes. The distributions are both BIOS and UEFI compatible.
+                        </p>
+
+
+                        <h3>How are so many distributions developed?</h3>
+                        <p>
+                            Nixovena Labs is able to develop 11 distributions through highly efficient AI-assisted
+                            workflows and structured process management behind the scenes. In addition, a dedicated
+                            internal Build Kitchen distribution called Releng Machine keeps batch build times very
+                            short.
+                        </p>
+
+                        <h3>What is Releng Machine?</h3>
+                        <p>
+                            Releng Machine is a large-scale automation network built on operations research and
+                            discrete mathematics that dramatically shortens distribution development cycles. Once the
+                            design of each Linux distribution is complete, Releng Machine automatically builds each
+                            distribution in sequence, runs validations, and uploads the resulting ISO files to the
+                            servers. All development processes are also carried out inside Releng Machine, making it
+                            possible to build many distributions in a short period of time. Releng Machine is exclusive
+                            to Nixovena Labs, and there are currently no plans to release it publicly.
+                        </p>
+
+                        <h3>How can I support you?</h3>
+                        <p>
+                            The best support you can give is leaving positive reviews for the distributions and sharing
+                            them with others.
+                        </p>
+                    </section>
+
+                    <!-- Ethics -->
+                    <section class="prose-section" id="ethics">
+                        <h2>Ethics: Nixovena Labs</h2>
+
+                        <h3>Absolute Open Source</h3>
+                        <p>
+                            All Nixovena distributions, custom tools, and web infrastructure are completely open source.
+                            Code transparency, auditability, and sharing with the community are our foundational
+                            principles.
+                        </p>
+
+                        <h3>Zero Telemetry</h3>
+                        <p>
+                            Nixovena Labs distributions contain no telemetry, analytics, or user tracking mechanisms,
+                            and never will in the future. The data on your system belongs solely to you.
+                        </p>
+
+                        <h3>Official Repositories Only</h3>
+                        <p>
+                            Distributions use only the official repositories and mirrors of their upstream base
+                            distribution; no third-party repositories are included. Nixovena-specific custom software
+                            comes embedded directly in the system. This approach eliminates supply-chain risks from
+                            external repositories and minimizes the attack surface.
+                        </p>
+
+                        <h3>Complete Independence</h3>
+                        <p>
+                            We have no ties to any commercial company, foundation, sponsor, or political entity. Every
+                            decision is made purely through independent developer judgment.
+                        </p>
+
+                        <h3>No Donations</h3>
+                        <p>
+                            All distributions are produced through pure volunteer effort, and financial donations are
+                            never accepted. Our motivation to build is completely free from financial expectations.
+                        </p>
+
+                        <h3>User Sovereignty and Non-Coercion</h3>
+                        <p>
+                            The system never forces the user into specific services, account creation, or unwanted
+                            updates that interrupt their workflow. An operating system is not a manager; it is a quiet
+                            tool at the user's command.
+                        </p>
+
+                        <h3>Sustainability and Hardware Respect</h3>
+                        <p>
+                            Our software avoids unnecessary resource consumption that pushes users to buy new hardware.
+                            Running smoothly even on older and modest machines is both an ecological and ethical
+                            responsibility.
+                        </p>
+
+                        <h3>Bounded AI Ethics</h3>
+                        <p>
+                            In Nixovena Labs distributions, artificial intelligence is not used in developing kernel
+                            configurations, privacy software, critical system infrastructure, or network security
+                            components. Those layers are built entirely through direct human engineering and review. AI
+                            is used strictly as a supporting tool in frontend workflows, website design, general
+                            utility software, and documentation.
+                        </p>
+                    </section>
+
+                    <!-- Aesthetics -->
+                    <section class="prose-section" id="aesthetics">
+                        <h2>Aesthetics: Nixovena Labs</h2>
+
+                        <h3>Harmony of Purpose and Form</h3>
+                        <p>
+                            Every Nixovena Labs distribution has a consistent visual language and an original artistic
+                            approach that serves its reason for existing. Form always follows function.
+                        </p>
+
+                        <h3>Originality</h3>
+                        <p>
+                            The design language and philosophy of the distributions under Nixovena Labs are not copied
+                            from any other distribution; each system carries its own aesthetic character.
+                        </p>
+
+                        <h3>Simplicity and Minimalism</h3>
+                        <p>
+                            Instead of cluttered and visually fatiguing interface layouts, traditional, clean, and
+                            steady desktop environments are favored. Every unnecessary visual element is treated as
+                            noise that disrupts mental focus.
+                        </p>
+
+                        <h3>Visual Coherence</h3>
+                        <p>
+                            From the boot splash screen (Plymouth) to system settings, every layer of a distribution
+                            speaks the same design language. Foreign-looking or patched-together interface pieces have
+                            no place in the system.
+                        </p>
+
+                        <h3>Timelessness</h3>
+                        <p>
+                            Rather than chasing short-lived design trends and fleeting visual effects, we aim for a
+                            classic, mature interface aesthetic that remains current and calm years later.
+                        </p>
+                    </section>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="footer-brand">
+                        <img src="Assets/nixovena.png" alt="Nixovena Labs Logo">
+                        <span>Nixovena Linux &amp; AI Labs</span>
+                    </div>
+                    <p>Independent non-profit organization developing free, open-source Linux distributions for every
+                        audience.</p>
+                    <div class="footer-social">
+                        <a href="https://github.com/Nixovena" target="_blank" rel="noopener noreferrer"
+                            aria-label="GitHub">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                            </svg>
+                        </a>
+                        <a href="https://x.com/Nixovena" target="_blank" rel="noopener noreferrer" aria-label="X">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                            </svg>
+                        </a>
+                        <a href="https://youtube.com/@Nixovena" target="_blank" rel="noopener noreferrer"
+                            aria-label="YouTube">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Homepage</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="distros.html">Distros</a></li>
+                        <li><a href="status.html">Status</a></li>
+                        <li><a href="announcements.html">Announcements</a></li>
+                        <li><a href="articles.html">Articles</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="docs.html">Docs</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Distributions</h4>
+                    <ul>
+                        <li><a href="distros.html#logilocky">Logilocky AI Linux</a></li>
+                        <li><a href="distros.html#zenclora">Zenclora OS</a></li>
+                        <li><a href="distros.html#fishy">Fishy Linux</a></li>
+                        <li><a href="distros.html#leng">LENG Toolkit Live</a></li>
+                        <li><a href="distros.html#hardenwing">Hardenwing OS</a></li>
+                        <li><a href="distros.html#overkill">Overkill Linux</a></li>
+                        <li><a href="distros.html#almighty">Almighty Linux</a></li>
+                        <li><a href="distros.html#upt">Ultra Performance Tuning</a></li>
+                        <li><a href="distros.html#archanoxy">Archanoxy</a></li>
+                        <li><a href="distros.html#linoutrox">Linoutrox</a></li>
+                        <li><a href="distros.html#releng">Releng Machine</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="docs.html#getting-started">Getting Started</a></li>
+                        <li><a href="about.html#faq">FAQ</a></li>
+                        <li><a href="docs.html#known-issues">Install Troubleshooting</a></li>
+                        <li><a href="docs.html#contributing">Contributing</a></li>
+                        <li><a href="docs.html#legal">Legal &amp; Copyright</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>&copy; 2026 <a href="https://nixovena.org" style="color: inherit;">Nixovena Linux &amp; AI
+                        Labs</a>. All rights reserved.</span>
+                <span>Independent Open Source Organization</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
